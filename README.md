@@ -20,5 +20,6 @@ Those are some of the most important items i had to apply:
 
 ## Challenges
 
-- Accessibility is still a little complicated, and it's worth stopping for a moment before starting to think about the physical structure of your site.
-- Color is not just a feature, it can easily change the whole vibe — choose it carefully to make things stand out.
+- Accessibility is still a little complicated to me, and it's worth stopping for a moment before starting to think about the physical structure of your site so you don´t waste your time.
+- Color is not just a feature, it can easily change the whole vibe — choose it carefully to make things stand out. Not all the oranges are the same, I know it now.
+- Sometimes is easier to make your style work in the HTML, and sometimes it can be a better practice.
