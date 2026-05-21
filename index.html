@@ -3,48 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fixed gear CULTURE</title>
+  <title>Fixed gear culture</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header class="top-banner">
-    <div class="banner-content">
-      <p>Join our community. <strong> +100 fixie riders</strong> and skidding. <strong>No freewheel.</strong></p>
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="nav-brand">
+      <img src="https://res.cloudinary.com/dhhxrrgut/image/upload/v1779379197/bikes-for-refugees_logo_exdbxf.jpg" alt="Fixed Gear Culture logo">
     </div>
-  </header>
+    <ul class="nav-list" role="list">
+      <li><a href="#" aria-current="page">Home</a></li>
+      <li><a href="#">About fixies</a></li>
+      <li><a href="#">Rides & events</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <a href="#" class="btn-donate" role="button">Donate a fixie</a>
+  </nav>
 
   <div class="layout-container">
 
-    <main class="main-content">
+    <main class="main-content" id="main-content">
 
-      <section class="hero">
-        <img class="hero-bg" src="imgs/header-bike.jpg" alt="Fixed gear bike with track frame">
+      <header class="top-banner" role="banner">
+        <div class="banner-content">
+          <p>Join our community. <strong>+100 fixie riders</strong> and skidding. <strong>No freewheel.</strong></p>
+        </div>
+      </header>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-bg" src="https://res.cloudinary.com/dhhxrrgut/image/upload/v1779379187/header-bike_ms0wh0.jpg" alt="Fixed gear bike with track frame leaning against a wall">
 
         <div class="hero-text">
-          <h1>Fixed gear.</h1>
+          <h1 id="hero-title">Fixed gear.</h1>
           <p>Pure. Simple. Direct connection between pedals and wheels.</p>
           <div class="buttons-group">
-            <button class="btn btn-primary">Learn About fixies</button>
-            <button class="btn btn-secondary">Join The ride</button>
+            <button class="btn btn-primary">Learn About Fixies</button>
+            <button class="btn btn-secondary">Join The RIDE</button>
           </div>
         </div>
       </section>
 
-      <section class="learn-more-section">
-        <h2 class="section-title">THE FIXIE GUIDE</h2>
+      <section class="learn-more-section" aria-labelledby="guide-title">
+        <h2 class="section-title" id="guide-title">THE FIXIE GUIDE</h2>
         <div class="cards-grid">
 
           <article class="card">
             <h3>What's a fixed gear bike?</h3>
-            <p>xxx</p>
-            <a href="#" class="nav-link"><span>&#9656;</span> More details</a>
+            <p>A fixie has no freewheel mechanism, so the pedals move whenever the wheel moves. You can't coast — it's just you and the road, totally in sync. That's what makes it so addictive.</p>
+            <a href="#" class="card-link"><span aria-hidden="true">&#9656;</span> Learn more</a>
           </article>
 
           <article class="card">
             <h3>Is contrapedal braking safe?</h3>
-            <p>xxx</p>
-            <a href="#" class="nav-link"><span>&#9656;</span> Braking guide</a>
+            <p>Skidding to a stop is a skill that takes practice. Many riders use a front brake as backup, especially when starting out. Proper technique and awareness go a long way on a fixie.</p>
+            <a href="#" class="card-link"><span aria-hidden="true">&#9656;</span> Braking guide</a>
           </article>
 
         </div>
@@ -52,42 +65,49 @@
 
     </main>
 
-    <aside class="sidebar">
-      <h2 class="section-title">RIDES & EVENTS</h2>
+    <aside class="sidebar" aria-label="Upcoming rides">
+      <h2 class="section-title" id="events-title">UPCOMING RIDES</h2>
 
-      <div class="events-list">
+      <div class="events-list" role="list">
 
-        <article class="event-card">
-          <img src="imgs/spring-fundraisers_thumbnail.jpg" alt="Fixie community ride">
+        <article class="event-card" role="listitem">
+          <img src="https://res.cloudinary.com/dhhxrrgut/image/upload/v1779379182/spring-fundraisers_thumbnail_eliywu.jpg" alt="Weekly fixie group ride">
           <div class="event-details">
-            <h3><a href="#" class="nav-link">Weekly fixed gear meetup</a></h3>
-            <p>xxx</p>
+            <h3><a href="#" class="card-link">Weekly fixed gear meetup</a></h3>
+            <p>Join us every Saturday morning for a group ride through the city. All levels welcome.</p>
           </div>
         </article>
 
-        <article class="event-card">
-          <img src="imgs/bikes-for-refugees_logo.jpg" alt="Fixie workshop">
+        <article class="event-card" role="listitem">
+          <img src="https://res.cloudinary.com/dhhxrrgut/image/upload/v1779379197/bikes-for-refugees_logo_exdbxf.jpg" alt="Contrapedal braking workshop">
           <div class="event-details">
-            <h3><a href="#" class="nav-link">Contrapedal braking workshop</a></h3>
-            <p>xxx</p>
+            <h3><a href="#" class="card-link">Contrapedal braking workshop</a></h3>
+            <p>Learn how to skid safely and control your fixie without a rear brake.</p>
           </div>
         </article>
 
-        <article class="event-card">
-          <img src="imgs/edinburgh-damascus_thumbnail.png" alt="Fixed gear culture">
+        <article class="event-card" role="listitem">
+          <img src="https://res.cloudinary.com/dhhxrrgut/image/upload/v1779379192/edinburgh-damascus_thumbnail_ngl0g2.png" alt="Fixed gear track session">
           <div class="event-details">
-            <h3><a href="#" class="nav-link">Que</a></h3>
-            <p>xxx</p>
+            <h3><a href="#" class="card-link">Track day at the velodrome</a></h3>
+            <p>Take your fixie to the track. Open session for all riders, no experience needed.</p>
           </div>
         </article>
 
       </div>
 
       <div class="facebook-link-container">
-        <a href="#" class="nav-link facebook-link">See all events</a>
+        <a href="#" class="card-link facebook-link"> All upcoming rides</a>
       </div>
     </aside>
 
   </div>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>Fixed gear culture is a personal project for fixie riders who love the simplicity of riding with no freewheel.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
